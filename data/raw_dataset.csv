@@ -1,0 +1,7 @@
+customer_id,name,dob,city,purchase_date,amount
+101,Anita,21-05-1998,Hyderabad,10-01-2024,250
+102,Ravi,15-08-2000, Vizag ,10-02-2024,500
+103,Sneha,,Chennai,05-03-2024,700
+104,Kiran,10-12-1995,hyderabad,10-01-2024,250
+104,Kiran,10-12-1995,hyderabad,10-01-2024,250
+105,Amit,19-07-1992,,12-04-2024,1200

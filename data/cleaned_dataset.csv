@@ -1,0 +1,6 @@
+customer_id,name,dob,city,purchase_date,amount,age,spending_category
+101,Anita,1998-05-21,hyderabad,2024-01-10,250,28,Low
+102,Ravi,2000-08-15,vizag,2024-02-10,500,26,Low
+103,Sneha,1992-07-19,chennai,2024-03-05,700,34,High
+104,Kiran,1995-12-10,hyderabad,2024-01-10,250,31,Low
+105,Amit,1992-07-19,unknown,2024-04-12,1200,34,High
